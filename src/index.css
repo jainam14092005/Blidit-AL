@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "./styles/design-tokens.css";
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-navy-950: #08131a;
+  --color-navy-900: #0e202b;
+  --color-navy-850: #073b50;
+  --color-navy-800: #132b3a;
+  --color-navy-700: #183648;
+  --color-amber-400: #ffc233;
+  --color-amber-500: #ffb000;
+  --color-amber-600: #d99500;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bildit-bg-canvas);
+    color: var(--bildit-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 169, 181, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 176, 0, 0.55);
+}
+
+/* Ambient subtle #073B50 teal-navy & #FFB000 amber glow */
+.bildit-ambient-glow {
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(255, 176, 0, 0.09), transparent 40%),
+    radial-gradient(circle at 82% 8%, rgba(7, 59, 80, 0.42), transparent 50%);
+}
+
+html.light .bildit-ambient-glow {
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(255, 176, 0, 0.12), transparent 40%),
+    radial-gradient(circle at 82% 8%, rgba(7, 59, 80, 0.1), transparent 50%);
+}
+
+/* Markdown prose formatting for AI responses */
+.bildit-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--bildit-text-secondary);
+}
+
+.bildit-prose > *:first-child {
+  margin-top: 0;
+}
+
+.bildit-prose > *:last-child {
+  margin-bottom: 0;
+}
+
+.bildit-prose p {
+  margin: 0.75rem 0;
+}
+
+.bildit-prose h1,
+.bildit-prose h2,
+.bildit-prose h3,
+.bildit-prose h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--bildit-text-primary);
+  margin: 1.25rem 0 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+.bildit-prose h1 { font-size: 1.375rem; }
+.bildit-prose h2 { font-size: 1.1875rem; }
+.bildit-prose h3 { font-size: 1.0625rem; }
+
+.bildit-prose ul,
+.bildit-prose ol {
+  margin: 0.75rem 0;
+  padding-left: 1.5rem;
+}
+
+.bildit-prose ul { list-style-type: disc; }
+.bildit-prose ol { list-style-type: decimal; }
+
+.bildit-prose li {
+  margin: 0.3rem 0;
+}
+
+.bildit-prose blockquote {
+  margin: 0.85rem 0;
+  padding: 0.5rem 1rem;
+  border-left: 3px solid var(--bildit-amber-500);
+  background: var(--bildit-bg-surface);
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--bildit-text-secondary);
+}
+
+.bildit-prose a {
+  color: var(--bildit-amber-500);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bildit-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid var(--bildit-border-strong);
+}
+
+.bildit-prose th,
+.bildit-prose td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--bildit-border-subtle);
+  text-align: left;
+}
+
+.bildit-prose th {
+  background: var(--bildit-bg-elevated);
+  color: var(--bildit-text-primary);
+  font-weight: 600;
+}
+
+.bildit-prose hr {
+  border: 0;
+  border-top: 1px solid var(--bildit-border-subtle);
+  margin: 1.25rem 0;
+}

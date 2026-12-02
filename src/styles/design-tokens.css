@@ -1,0 +1,118 @@
+/* ============================================================================
+ * BILDIT AI — Brand Design System Tokens (Derived from Uploaded BILDIT Logo)
+ * Logo Palette:
+ *   - Primary Teal-Navy: #073B50
+ *   - Amber-Gold:        #FFB000
+ *   - Deep Teal Canvas:  #08131A
+ *   - Teal-Navy Surface: #0E202B
+ *   - White:             #FFFFFF
+ *   - Muted Slate:       #9BA9B5
+ * Supports both Dark (default) and Light themes.
+ * ============================================================================ */
+
+:root,
+html.dark {
+  color-scheme: dark;
+
+  /* Core Brand Tokens */
+  --bildit-navy-primary: #073b50;
+  --bildit-navy-deep: #052634;
+  --bildit-bg-canvas: #08131a;
+  --bildit-bg-sidebar: #060f15;
+  --bildit-bg-surface: #0e202b;
+  --bildit-bg-elevated: #132b3a;
+  --bildit-bg-hover: #183648;
+
+  /* Amber Accents (from BILDIT logo 'B') */
+  --bildit-amber-400: #ffc233;
+  --bildit-amber-500: #ffb000;
+  --bildit-amber-600: #d99500;
+  --bildit-amber-soft: rgba(255, 176, 0, 0.14);
+  --bildit-amber-border: rgba(255, 176, 0, 0.38);
+
+  /* Typography */
+  --bildit-text-primary: #ffffff;
+  --bildit-text-secondary: #d4e0e7;
+  --bildit-text-muted: #9ba9b5;
+
+  /* Borders & Dividers (teal-tinted) */
+  --bildit-border-subtle: rgba(145, 184, 204, 0.14);
+  --bildit-border-strong: rgba(145, 184, 204, 0.28);
+
+  /* Semantic Status */
+  --bildit-success: #10b981;
+  --bildit-danger: #ef4444;
+  --bildit-warning: #ffb000;
+
+  /* shadcn/ui semantic variables */
+  --background: #08131a;
+  --foreground: #ffffff;
+  --card: #0e202b;
+  --card-foreground: #ffffff;
+  --popover: #0e202b;
+  --popover-foreground: #ffffff;
+  --primary: #ffb000;
+  --primary-foreground: #073b50;
+  --secondary: #073b50;
+  --secondary-foreground: #ffffff;
+  --muted: #0e202b;
+  --muted-foreground: #9ba9b5;
+  --accent: #132b3a;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #fef2f2;
+  --border: rgba(145, 184, 204, 0.16);
+  --input: rgba(145, 184, 204, 0.24);
+  --ring: #ffb000;
+  --radius: 0.75rem;
+}
+
+html.light {
+  color-scheme: light;
+
+  --bildit-navy-primary: #073b50;
+  --bildit-navy-deep: #052b3b;
+  --bildit-bg-canvas: #f3f7f9;
+  --bildit-bg-sidebar: #e9f0f4;
+  --bildit-bg-surface: #ffffff;
+  --bildit-bg-elevated: #f8fbfc;
+  --bildit-bg-hover: #dde8ee;
+
+  --bildit-amber-400: #ffb000;
+  --bildit-amber-500: #e59c00;
+  --bildit-amber-600: #c28300;
+  --bildit-amber-soft: rgba(255, 176, 0, 0.16);
+  --bildit-amber-border: rgba(229, 156, 0, 0.42);
+
+  --bildit-text-primary: #073b50;
+  --bildit-text-secondary: #153e50;
+  --bildit-text-muted: #526d7c;
+
+  --bildit-border-subtle: rgba(7, 59, 80, 0.12);
+  --bildit-border-strong: rgba(7, 59, 80, 0.24);
+
+  --bildit-success: #059669;
+  --bildit-danger: #dc2626;
+  --bildit-warning: #d97706;
+
+  --background: #f3f7f9;
+  --foreground: #073b50;
+  --card: #ffffff;
+  --card-foreground: #073b50;
+  --popover: #ffffff;
+  --popover-foreground: #073b50;
+  --primary: #073b50;
+  --primary-foreground: #ffffff;
+  --secondary: #dde8ee;
+  --secondary-foreground: #073b50;
+  --muted: #e9f0f4;
+  --muted-foreground: #526d7c;
+  --accent: #dde8ee;
+  --accent-foreground: #073b50;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(7, 59, 80, 0.14);
+  --input: rgba(7, 59, 80, 0.22);
+  --ring: #073b50;
+  --radius: 0.75rem;
+}
